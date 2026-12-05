@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.30.3
+
+* **Crashing into a police car is always noticed.** The game often doesn't report a crash to the driver who caused it, especially when the police car belongs to another player's game, so some crashes into NPC police cars were missed. While you drive, the script now also checks for your car touching a police car at speed (over about 9 mph, so parking bumps don't count). Either way, you get pulled over for reckless driving right away.
+
 ## 1.30.2
 
 * **No black screen after respawning.** Pressing E to respawn with ak47\_ambulancejob (and other ambulance scripts) could leave the screen black for good. The police could revive, heal, restrain or cuff the player while the ambulance script was still fading them out and moving them to the hospital.

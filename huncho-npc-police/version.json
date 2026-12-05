@@ -1,7 +1,8 @@
 {
-  "version": "1.30.2",
+  "version": "1.30.3",
   "download": "https://keymaster.fivem.net",
   "changelog": [
+    "Crashing into a police car is always noticed",
     "Fixed a black screen after respawning with ak47_ambulancejob and other ambulance scripts",
     "Players downed in a vehicle are pulled out and given first aid",
     "Fairer foot chases, no arrest when downed by a player, police crashes and attacks always count, healed when hurt",
