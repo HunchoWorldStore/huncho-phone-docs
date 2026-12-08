@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.15.3
+
+- **Fix for the latest ox_inventory (2.48 and up): Dominoes and Slumlords start every time.** Newer ox_inventory calls the item's `export` before anything else and, with `consume = 0`, never sends "used item" afterwards. The two games now start on that first call, and they also answer to the old export names (`sage_dominoes.useTableItem`, `sage_slumlords.useBoard`), so item lines left over from the standalone scripts work without editing your items file.
+- Don't run the old `sage_dominoes` or `sage_slumlords` folders next to the pack.
+
 ## 1.15.2
 
 - **Fix: Dominoes and Slumlords items did nothing on ox_inventory** (Qbox and others). Both games now catch the item use directly, like the other six games, so they work whatever the item's `export` line says, including items that still point at the old `sage_dominoes` or `sage_slumlords` resources (that was the `No such export useBoard in resource sage_slumlords` error).

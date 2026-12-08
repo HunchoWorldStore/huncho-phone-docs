@@ -1,19 +1,19 @@
 {
   "store": {
-    "version": "1.15.2",
+    "version": "1.15.3",
     "date": "2026-12-07",
     "notes": [
-      "Fix: Dominoes and Slumlords items now work on ox_inventory (Qbox and others), even if the item still points at the old sage_dominoes / sage_slumlords resource",
+      "Fix for the latest ox_inventory: Dominoes and Slumlords start every time, even with item lines from the old standalone scripts",
       "Update notices are now on: you'll see new versions here in the console",
       "Spanish, Portuguese (Brazil), French and German for every game (1.15.0)"
     ],
     "download": "https://keymaster.fivem.net/asset-grants"
   },
   "server": {
-    "version": "1.15.2",
+    "version": "1.15.3",
     "date": "2026-12-07",
     "notes": [
-      "Fix: Dominoes and Slumlords items now work on ox_inventory"
+      "Fix for the latest ox_inventory: Dominoes and Slumlords start every time, even with item lines from the old standalone scripts"
     ]
   },
   "fayettenam": {
