@@ -1,11 +1,11 @@
 {
   "store": {
-    "version": "1.15.1",
-    "date": "2026-11-07",
+    "version": "1.15.2",
+    "date": "2026-12-07",
     "notes": [
+      "Fix: Dominoes and Slumlords items now work on ox_inventory (Qbox and others), even if the item still points at the old sage_dominoes / sage_slumlords resource",
       "Update notices are now on: you'll see new versions here in the console",
-      "Spanish, Portuguese (Brazil), French and German for every game (1.15.0)",
-      "One admin panel for the whole pack: /gamepack (1.14.0)"
+      "Spanish, Portuguese (Brazil), French and German for every game (1.15.0)"
     ],
     "download": "https://keymaster.fivem.net/asset-grants"
   },

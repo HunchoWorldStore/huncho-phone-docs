@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.15.2
+
+- **Fix: Dominoes and Slumlords items did nothing on ox_inventory** (Qbox and others). Both games now catch the item use directly, like the other six games, so they work whatever the item's `export` line says, including items that still point at the old `sage_dominoes` or `sage_slumlords` resources (that was the `No such export useBoard in resource sage_slumlords` error).
+- If your Slumlords item still points at an old resource, the console tells you once at startup. It works anyway; you can change it to `server = { export = 'hunchoworld_gamepack.useBoard' }` when you like.
+- The `Event hook "hunchoworld_gamepack:usingItem:N" has rejected the action` lines from ox_inventory are normal: the pack keeps the item in your pocket and takes it itself when the table goes down.
+
 ## 1.15.1
 
 - **Update notices are now on.** The pack checks for a new version when it starts and every 6 hours, and prints what's new in the server console. Turn it off with `Config.UpdateCheck.enabled = false` in `games/admin/config.lua`.
